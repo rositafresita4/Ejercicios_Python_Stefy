@@ -1,0 +1,5 @@
+#Infinito, not doing this is a mistake nwn
+i = 54
+while i >= 10:
+    print(i)
+    i += 2
